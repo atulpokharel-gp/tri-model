@@ -4,3 +4,4 @@
   3B Q4: 150/200 done, 111 correct
   3B Q4: 200/200 done, 147 correct
 3B Q4    GSM8K =  73.5%   (published ~79%)
+  7B Q4: 50/200 done, 36 correct
