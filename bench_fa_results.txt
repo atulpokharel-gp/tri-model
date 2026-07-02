@@ -1,0 +1,13 @@
+=== 7B FLASH-ATTENTION / KV-QUANT SPEED TEST ===
+
+[PLAIN  -ngl 99 -c 4096]
+38.2 tok/s (n=179)
+
+[FLASH-ATTN  -fa on -ctk q8_0 -ctv q8_0]
+25.6 tok/s (n=200)
+
+=== SUMMARY ===
+plain        : 38.2 tok/s
+flash-attn   : 25.6 tok/s
+change       : 0.67x
+ALLDONE

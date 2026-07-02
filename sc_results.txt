@@ -1,0 +1,4 @@
+=== SELF-CONSISTENCY (greedy vs majority-vote of 5 samples) ===
+0.5B distilled   greedy  50%   self-consistency@5  88%
+3B               greedy  88%   self-consistency@5 100%
+ALLDONE

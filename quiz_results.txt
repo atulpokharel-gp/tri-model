@@ -1,0 +1,5 @@
+=== SPEED + ACCURACY HEAD-TO-HEAD ===
+0.5B distilled Q4    accuracy  75%   speed  178.6 tok/s
+3B Q4                accuracy  88%   speed  106.8 tok/s
+7B Q4                accuracy 100%   speed     63 tok/s
+ALLDONE

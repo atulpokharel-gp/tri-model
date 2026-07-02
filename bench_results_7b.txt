@@ -1,0 +1,13 @@
+=== 7B SPECULATIVE DECODING BENCHMARK (teacher = Qwen2.5-7B Q4_K_M) ===
+
+[BASELINE  7B alone]
+{"cache_n":0,"prompt_n":23,"prompt_ms":487.832,"prompt_per_token_ms":21.21008695652174,"prompt_per_second":47.147378605749516,"predicted_n":179,"predicted_ms":5045.999,"predicted_per_token_ms":28.189938547486033,"predicted_per_second":35.47364951915369}
+
+[SPECULATIVE  0.5B student drafts 10 -> 7B verifies]
+{"cache_n":0,"prompt_n":23,"prompt_ms":479.315,"prompt_per_token_ms":20.839782608695653,"prompt_per_second":47.98514546801164,"predicted_n":179,"predicted_ms":5161.902,"predicted_per_token_ms":28.837441340782124,"predicted_per_second":34.67714032540719}
+
+=== SUMMARY ===
+baseline 7B    : 35.5 tok/s
+speculative    : 34.7 tok/s
+speedup        : 0.98x
+ALLDONE

@@ -1,0 +1,30 @@
+# === Model weights & binary artifacts (exceed GitHub's 100MB limit) ===
+*.gguf
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# === Model output / checkpoint directories ===
+models/
+distilled-student/
+distilled-student-4bit/
+self-improved-student/
+tts-student/
+tts-student-corpus/
+tts-student-img/
+tts-student-small/
+llama/
+
+# === Datasets / generated corpora / samples ===
+corpus/
+corpus_small/
+img_corpus/
+samples/
+
+# === Logs, caches, local tooling ===
+*.log
+*.log.out
+__pycache__/
+.cache/
+.claude/

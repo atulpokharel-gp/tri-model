@@ -1,0 +1,13 @@
+=== SPECULATIVE DECODING BENCHMARK (teacher 1.5B Q4_K_M) ===
+
+[BASELINE  teacher alone]
+{"cache_n":0,"prompt_n":23,"prompt_ms":318.503,"prompt_per_token_ms":13.84795652173913,"prompt_per_second":72.21282060137581,"predicted_n":143,"predicted_ms":1165.05,"predicted_per_token_ms":8.147202797202796,"predicted_per_second":122.74151323977512}
+
+[SPECULATIVE  student drafts 10 -> teacher verifies]
+{"cache_n":0,"prompt_n":23,"prompt_ms":164.29,"prompt_per_token_ms":7.14304347826087,"prompt_per_second":139.9963479213586,"predicted_n":143,"predicted_ms":1346.153,"predicted_per_token_ms":9.413657342657343,"predicted_per_second":106.2286382008583}
+
+=== SUMMARY ===
+baseline    : 122.7 tok/s
+speculative : 106.2 tok/s
+speedup     : 0.87x
+ALLDONE
